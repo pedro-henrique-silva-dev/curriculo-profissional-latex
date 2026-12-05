@@ -1,0 +1,65 @@
+\documentclass[10.5pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{lmodern}
+\usepackage[top=1.5cm, bottom=1.5cm, left=1.7cm, right=1.7cm]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% Cores corporativas discretas
+\definecolor{primary}{HTML}{1B365D}
+\definecolor{textdark}{HTML}{1F2937}
+\definecolor{textmuted}{HTML}{4B5563}
+
+\color{textdark}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+% Formatação de seções (ATS-friendly, sem tabelas complexas)
+\titleformat{\section}
+  {\large\bfseries\color{primary}}
+  {}
+  {0em}
+  {\MakeUppercase}
+  [\vspace{-4pt}\color{primary}\rule{\textwidth}{0.6pt}]
+
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% Listas compactas e legíveis
+\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, topsep=2pt, parsep=0pt}
+
+\begin{document}
+
+% Cabeçalho
+\begin{center}
+  {\LARGE\bfseries\color{primary} PEDRO HENRIQUE PEREIRA DA SILVA}\\[4pt]
+  {\small\color{textmuted}
+    Centro, Camaragibe - PE \textbar\
+    (81) 98857-8431 \textbar\
+    \href{mailto:pedro7685786@gmail.com}{pedro7685786@gmail.com} \\
+    LinkedIn: \href{https://www.linkedin.com/in/pedrohenriqueps-}{linkedin.com/in/pedrohenriqueps-} \textbar\
+    GitHub: \href{https://github.com/pedro-henrique-silva-dev}{github.com/pedro-henrique-silva-dev}
+  }
+\end{center}
+
+\vspace{2pt}
+
+% Objetivo Profissional
+\section{Objetivo Profissional}
+Atuar na área de Tecnologia da Informação, com foco em Desenvolvimento Back-end, Desenvolvimento de Software e Análise de Sistemas.
+
+% Seções modulares
+\input{sections/resumo}
+\input{sections/experiencia}
+\input{sections/projetos}
+\input{sections/habilidades}
+\input{sections/formacao}
+\input{sections/cursos}
+\input{sections/idiomas}
+
+\end{document}
