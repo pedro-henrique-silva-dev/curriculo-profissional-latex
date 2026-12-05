@@ -4,21 +4,21 @@
 \usepackage[T1]{fontenc}
 \usepackage[brazil]{babel}
 \usepackage{lmodern}
-\usepackage[top=1.5cm, bottom=1.5cm, left=1.7cm, right=1.7cm]{geometry}
+\usepackage[top=1.6cm, bottom=1.6cm, left=1.8cm, right=1.8cm]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{xcolor}
 \usepackage[hidelinks]{hyperref}
 
-% Cores corporativas discretas
+% Cores corporativas discretas com texto principal preto/escuro
 \definecolor{primary}{HTML}{1B365D}
-\definecolor{textdark}{HTML}{1F2937}
-\definecolor{textmuted}{HTML}{4B5563}
+\definecolor{textdark}{HTML}{000000}
+\definecolor{textmuted}{HTML}{374151}
 
 \color{textdark}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{3pt}
+\setlength{\parskip}{4pt}
 
 % Formatação de seções (ATS-friendly, sem tabelas complexas)
 \titleformat{\section}
@@ -28,16 +28,16 @@
   {\MakeUppercase}
   [\vspace{-4pt}\color{primary}\rule{\textwidth}{0.6pt}]
 
-\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titlespacing*{\section}{0pt}{11pt}{6pt}
 
-% Listas compactas e legíveis
-\setlist[itemize]{leftmargin=1.2em, itemsep=2pt, topsep=2pt, parsep=0pt}
+% Listas uniformes e legíveis
+\setlist[itemize]{leftmargin=1.2em, itemsep=2.5pt, topsep=2.5pt, parsep=0pt}
 
 \begin{document}
 
 % Cabeçalho
 \begin{center}
-  {\LARGE\bfseries\color{primary} PEDRO HENRIQUE PEREIRA DA SILVA}\\[4pt]
+  {\LARGE\bfseries\color{textdark} PEDRO HENRIQUE PEREIRA DA SILVA}\\[5pt]
   {\small\color{textmuted}
     Centro, Camaragibe - PE \textbar\
     (81) 98857-8431 \textbar\
@@ -47,11 +47,11 @@
   }
 \end{center}
 
-\vspace{2pt}
+\vspace{3pt}
 
 % Objetivo Profissional
 \section{Objetivo Profissional}
-Atuar na área de Tecnologia da Informação, com foco em Desenvolvimento Back-end, Desenvolvimento de Software e Análise de Sistemas.
+Atuar como Desenvolvedor Full Stack, com foco no desenvolvimento de aplicações Front-end e Back-end, construção de APIs REST, bancos de dados e sistemas escaláveis.
 
 % Seções modulares
 \input{sections/resumo}
